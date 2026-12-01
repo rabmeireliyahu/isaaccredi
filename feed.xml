@@ -522,5 +522,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:05:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Halajot Yalkut Yosef - Sr. Isaac Credi 1-12-2026</title>
+      <description>Halajot Yalkut Yosef - Sr. Isaac Credi 1-12-2026</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/Halajot%20Yalkut%20Yosef%20-%20Sr.%20Isaac%20Credi%201-12-2026.mp3" length="5245868" type="audio/mpeg"/>
+      <guid isPermaLink="false">Halajot Yalkut Yosef - Sr. Isaac Credi 1-12-2026.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 08:48:09 -0000</pubDate>
+      <itunes:duration>00:05:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

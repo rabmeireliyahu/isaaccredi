@@ -630,5 +630,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:04:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Mandar la ropa a la tintorería, Construir en Shabat - Sr. Isaac Credi</title>
+      <description>Mandar la ropa a la tintorería, Construir en Shabat - Sr. Isaac Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/Mandar%20la%20ropa%20a%20la%20tintorer%C3%ADa%2C%20Construir%20en%20Shabat%20-%20Sr.%20Isaac%20Credi.mp3" length="5020844" type="audio/mpeg"/>
+      <guid isPermaLink="false">Mandar la ropa a la tintorería, Construir en Shabat - Sr. Isaac Credi.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 08:25:46 -0000</pubDate>
+      <itunes:duration>00:05:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

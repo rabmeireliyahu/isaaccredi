@@ -639,5 +639,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:05:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Seuda Shelishit Habdala - Sr. Isaac Credi</title>
+      <description>Seuda Shelishit Habdala - Sr. Isaac Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/Seuda%20Shelishit%20Habdala%20-%20Sr.%20Isaac%20Credi.mp3" length="4496684" type="audio/mpeg"/>
+      <guid isPermaLink="false">Seuda Shelishit Habdala - Sr. Isaac Credi.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 07:20:12 -0000</pubDate>
+      <itunes:duration>00:04:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

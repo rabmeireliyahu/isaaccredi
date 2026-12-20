@@ -666,5 +666,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:05:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>10 de Tebet - Sr. Isaac Credi</title>
+      <description>10 de Tebet - Sr. Isaac Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/10%20de%20Tebet%20-%20Sr.%20Isaac%20Credi.mp3" length="5271212" type="audio/mpeg"/>
+      <guid isPermaLink="false">10 de Tebet - Sr. Isaac Credi.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 10:22:00 -0000</pubDate>
+      <itunes:duration>00:05:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

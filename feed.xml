@@ -684,5 +684,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:03:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Hacer Kidush para los demás - Sr. Isaac Credi</title>
+      <description>Hacer Kidush para los demás - Sr. Isaac Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/Hacer%20Kidush%20para%20los%20dem%C3%A1s%20-%20Sr.%20Isaac%20Credi.mp3" length="4761260" type="audio/mpeg"/>
+      <guid isPermaLink="false">Hacer Kidush para los demás - Sr. Isaac Credi.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 08:56:55 -0000</pubDate>
+      <itunes:duration>00:04:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

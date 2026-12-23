@@ -693,5 +693,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:04:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Tefilot de Shabat y errores en las Tefilot - Sr. Isaac Credi</title>
+      <description>Tefilot de Shabat y errores en las Tefilot - Sr. Isaac Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/Tefilot%20de%20Shabat%20y%20errores%20en%20las%20Tefilot%20-%20Sr.%20Isaac%20Credi.mp3" length="3601580" type="audio/mpeg"/>
+      <guid isPermaLink="false">Tefilot de Shabat y errores en las Tefilot - Sr. Isaac Credi.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 09:53:44 -0000</pubDate>
+      <itunes:duration>00:03:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

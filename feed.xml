@@ -702,5 +702,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:03:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Texto de Tefilot de Shabat, Rezo de Mujeres Musaf - Sr. Isaac Credi</title>
+      <description>Texto de Tefilot de Shabat, Rezo de Mujeres Musaf - Sr. Isaac Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/Texto%20de%20Tefilot%20de%20Shabat%2C%20Rezo%20de%20Mujeres%20Musaf%20-%20Sr.%20Isaac%20Credi.mp3" length="2892716" type="audio/mpeg"/>
+      <guid isPermaLink="false">Texto de Tefilot de Shabat, Rezo de Mujeres Musaf - Sr. Isaac Credi.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 10:09:00 -0000</pubDate>
+      <itunes:duration>00:03:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

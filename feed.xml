@@ -720,5 +720,14 @@ https://chat.whatsapp.com/CpEdVK8dJoGDrETN9HIRA2</description>
       <itunes:duration>00:03:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Birkat Halebana - Sr. Isaac Credi</title>
+      <description>Birkat Halebana - Sr. Isaac Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-isaaccredi/Birkat%20Halebana%20-%20Sr.%20Isaac%20Credi.mp3" length="3384236" type="audio/mpeg"/>
+      <guid isPermaLink="false">Birkat Halebana - Sr. Isaac Credi.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 10:48:08 -0000</pubDate>
+      <itunes:duration>00:03:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
